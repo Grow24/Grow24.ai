@@ -21,7 +21,7 @@ const getApiEndpoint = () => {
     return chatEndpoint.replace('/api/chat', '/api/leads')
   }
   const chatEndpoint =
-    import.meta.env.VITE_API_ENDPOINT || 'https://pbmpchatbotbackend.zeabur.app/api/chat'
+    import.meta.env.VITE_API_ENDPOINT || 'http://ruy3huacdpyitrbfgzdtjx9.189.72.187.82.sslip.io/api/chat'
   return chatEndpoint.replace('/api/chat', '/api/leads')
 }
 

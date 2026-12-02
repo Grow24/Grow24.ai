@@ -42,7 +42,7 @@ ENV VITE_API_URL=${VITE_API_URL}
 
 # Main site chatbot / leads / contact email (build-time — Vite bakes these in).
 # Zeabur frontend Variables must set these BEFORE rebuild.
-ARG VITE_API_ENDPOINT=https://pbmpchatbotbackend.zeabur.app/api/chat
+ARG VITE_API_ENDPOINT=https://ruy3huacdpyitrbfgzdtjx9.189.72.187.82.sslip.io/api/chat
 ENV VITE_API_ENDPOINT=${VITE_API_ENDPOINT}
 ARG VITE_SEND_EMAIL_ENDPOINT=
 ENV VITE_SEND_EMAIL_ENDPOINT=${VITE_SEND_EMAIL_ENDPOINT}
